@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro</title>
+    <link rel="stylesheet"; type="text/css"; href="../CSS/Cabeca.css">
+    <link rel="stylesheet"; type="text/css"; href="../CSS/Pe.css">
+    <link rel="stylesheet"; type="text/css"; href="../CSS/Posicoes.css">
+    <link rel="stylesheet"; type="text/css"; href="../CSS/Estilos.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <button class="nomealto"><a class="branco" href="../HTML/Index.html">InfoSports</a></button>
+        </nav>
+            <ul>
+                <button class="butao"><link><a href="../HTML/Login.html">Login</a></button>
+                <button class="butao"><link><a href="../HTML/Registro.html">Registro</a></button>
+                <button class="butao"><link><a href="../HTML/Contato.html">Contato</a></button>
+            </ul>
+        </nav>
+    </header>
+    <br>
+    <br>
+    <br>
+<div class="box">
+<p class="titulo">Cadastre-se para acompanhar as notícias!</p>
+<input type="text" placeholder="Nome e sobrenome" class="inputlogin" id="nome_registro">
+<br>
+<input type="text" placeholder="Email" class="inputlogin" id="email_registro">
+<br>
+<input type="text" placeholder="Telefone" class="inputlogin" id="telefone_registro">
+<br>
+<button class="envio" type="submit" onclick="validar_registro()">Concluir</button>
+</div>
+<div class="espaco"></div>
+<footer>
+    <button class="nomebaixo"><a class="branco" href="../HTML/Index.html">InfoSports</a></button>
+    <button class="butaum"><a class="branco" href="../HTML/Index.html">VOLTAR PARA O TOPO</a></button>
+</footer>
+<script>
+    function validar_registro() {
+        let nome = document.getElementById('nome_registro');
+        if (nome.value="") {
+        alert("Nome não informado");
+    } 
+        let email = document.getElementById('email_registro');
+        if (email.value="") {
+        alert("Email não informado");
+    } 
+        let telefone = document.getElementById('telefone_registro');
+        if (telefone.value="") {
+        alert("Telefone não informado");
+    }
+    }
+</script>
+</body>
+</html>
